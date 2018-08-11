@@ -12,7 +12,7 @@ To alleviate your issues just go to
 
 #### Tools -> DDLC Theme -> DDLC Theme Chooser
 
-![Pick your club member](assets/chooser.png)
+![Pick your club member](https://raw.githubusercontent.com/cyclic-reference/ddlc-jetbrains-theme/master/assets/chooser.png)
 
 And pick out your _favorite_ club member.
 
@@ -24,6 +24,6 @@ By default, the theme automatically gives you your favorite club member in the b
 If you ever need to be productive, you can hide them using the panel option
 
 #### Tools -> DDLC Theme -> Panel Options -> Toggle Club Member
-![Toggle](assets/toggle.png)
+![Toggle](https://raw.githubusercontent.com/cyclic-reference/ddlc-jetbrains-theme/master/assets/toggle.png)
 
 > Be sure to install the DDLC file colors as well!
