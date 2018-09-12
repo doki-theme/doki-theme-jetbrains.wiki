@@ -25,5 +25,3 @@ If you ever need to be productive, you can hide them using the panel option
 
 #### Tools -> DDLC Theme -> Panel Options -> Toggle Club Member
 ![Toggle](https://raw.githubusercontent.com/cyclic-reference/ddlc-jetbrains-theme/master/assets/toggle.png)
-
-> Be sure to install the DDLC file colors as well!
