@@ -7,7 +7,7 @@ Now I am left with these pictures in the IDE! (I want them gone please!)
 
 1. Re-install the plugin
 1. Toggle club member (this shows and hides the images)
-![screen shot 2018-10-02 at 12 31 18 pm](https://user-images.githubusercontent.com/15972415/46365849-3c32c680-c63f-11e8-8787-30dd4a241e3e.png)
+![screen shot 2018-10-02 at 12 31 18 pm](https://user-images.githubusercontent.com/15972415/47397048-fc697700-d6f2-11e8-8440-79093b494916.png)
 1. Re-Uninstall the plugin
 1. ????
 1. Profit!
