@@ -1,6 +1,6 @@
 Hello Friend, it looks like you want to use The Doki Theme Ultimate.
 
-Cool! Well things are different you'll need to follow these steps:
+Cool! Well things are different, so you'll need to follow these steps:
 
 1. Disable your current Doki Theme plugin.
 1. Copy this link: https://jetbrains.assets.unthrottled.io/updatePlugins.xml
