@@ -9,9 +9,3 @@ Cool! Well things are different, so you'll need to follow these steps:
 1. Restart IDE
 1. ???
 1. Profit!
-
-## Find Previous Build Support
-
-You can find previous versions that support older IDEs here!
-
-https://jetbrains.assets.unthrottled.io/updatePluginsLinks.xml
