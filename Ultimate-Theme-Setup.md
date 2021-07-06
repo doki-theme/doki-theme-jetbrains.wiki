@@ -9,3 +9,5 @@ Cool! Well things are different, so you'll need to follow these steps:
 1. Restart IDE
 1. ???
 1. Profit!
+
+# Spoiler alert, Ultimate & Community have the same things
